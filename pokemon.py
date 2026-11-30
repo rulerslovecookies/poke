@@ -9,18 +9,21 @@ def print_pokemon():
         if language in pokemon ['name']:
             print(pokemon['name'][language])
         else:
-            print ("language not found")
+            print("language not found")
             
 print_pokemon()
 def pokemon_type():
-        find_type=input("what pokemon type you want to find?").capitalize()
-        for pokemon in data:
-          if find_type in pokemon['type']:
+    get_type=True
+    find_type=input("what pokemon type you want to find?").capitalize()
+    for pokemon in data:
+        if find_type in pokemon['type']:
               print(pokemon['name'][language])
-        else:
-            print("there no pokemon for that type buddy")
+    if get_type==False:
+        print("theres no pokemon for that type buddy")
 pokemon_type()    
-
+for pokemon in data2:
+    if find_type in pokemon['type']:
+        print({pokemon['ename']['language']})
 # find_moves= input('what pokemon you wanna find moves for?')
 # def pokemon_moves():
 #     for moves in data:
