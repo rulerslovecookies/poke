@@ -20,15 +20,14 @@ def pokemon_type():
               print(pokemon['name'][language])
     if get_type==False:
         print("theres no pokemon for that type buddy")
-pokemon_type()    
-for pokemon in data2:
-    if find_type in pokemon['type']:
-        print({pokemon['ename']['language']})
-# find_moves= input('what pokemon you wanna find moves for?')
-# def pokemon_moves():
-#     for moves in data:
-#         if moves 
 
+pokemon_type()    
+def get_moves():
+    type_move= input('what pokemon type moves you want').capitalize()
+    for pokemon in data2:
+        if type_move in pokemon['type']:
+            print(pokemon['ename'])
+get_moves()
 
 # pokemon_moves()
 # def name_pokemon():
